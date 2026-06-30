@@ -1,0 +1,6 @@
+{
+  "name": "News Portal",
+  "description": "A premium responsive news portal with breaking news, trending sidebar, categorized articles, custom search, interactive videos, and client-side authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
